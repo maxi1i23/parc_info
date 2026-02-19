@@ -1,0 +1,19 @@
+[
+    {
+        "type": "Ordinateur",
+        "id": 1,
+        "nom": "Dell XPS",
+        "etat": "Disponible",
+        "processeur": "i7",
+        "ram": 16,
+        "disque": 512
+    },
+    {
+        "type": "Imprimante",
+        "id": 2,
+        "nom": "HP LaserJet",
+        "etat": "Affecté",
+        "type_imp": "Laser",
+        "couleur": true
+    }
+]
